@@ -111,6 +111,15 @@
   ],
   "changelog": [
     {
+      "version": "3.2.2",
+      "date": "2026-12-26",
+      "items": [
+        "Skin-Katalog: Item-Details sind wieder gut lesbar, auch bei kleinem Menü",
+        "Skin-Katalog: keine Namen oder Links fremder Websites mehr",
+        "Neue Features kommen ab jetzt direkt mit den Live-Updates, ohne neue Installation"
+      ]
+    },
+    {
       "version": "3.2.1",
       "date": "2026-12-26",
       "items": [
@@ -163,7 +172,7 @@
     },
     {
       "q": "Woher kommen die Skin-Preise?",
-      "a": "Aus öffentlichen Community-Quellen wie Kirka Hub. Es sind Schätzungen, keine offiziellen Werte. Jede Angabe zeigt ihre Quelle und den Abrufzeitpunkt."
+      "a": "Aus öffentlichen Community-Preislisten. Es sind Schätzungen, keine offiziellen Werte. Jede Angabe zeigt, wann sie abgerufen wurde."
     },
     {
       "q": "Werden meine Daten hochgeladen?",
