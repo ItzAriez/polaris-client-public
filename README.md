@@ -1,10 +1,10 @@
-# Polaris Client – öffentliche Dateien
+# Polaris Client – public files
 
-Dieses Repository enthält nur, was Spieler ohne Zugriff auf den privaten Quellcode brauchen:
+This repository only contains what players need without access to the private source code:
 
-- die Download-Website (GitHub Pages: https://itzariez.github.io/polaris-client-public/)
-- Installer und `SHA256SUMS.txt` unter [Releases](https://github.com/ItzAriez/polaris-client-public/releases)
-- Alle Änderungen jeder Version: [CHANGELOG.md](CHANGELOG.md)
-- `updates/`: signierte Updates (Profile, Rollen, Abzeichen, Themen, Texte), die der Owner Client hochlädt
+- the download website (GitHub Pages: https://itzariez.github.io/polaris-client-public/)
+- installers and `SHA256SUMS.txt` under [Releases](https://github.com/ItzAriez/polaris-client-public/releases)
+- every change of every version: [CHANGELOG.md](CHANGELOG.md)
+- `updates/`: signed updates (profiles, roles, badges, themes, texts, features) uploaded by the Owner Client
 
-Kein Quellcode, kein privater Schlüssel. Clients akzeptieren nur Dateien mit gültiger Signatur.
+No source code, no private key. Clients only accept files with a valid signature.

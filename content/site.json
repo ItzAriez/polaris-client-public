@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-26T14:00:00.000Z",
   "branding": {
     "name": "Polaris Client",
-    "tagline": "Desktop-Client für Kirka.io",
+    "tagline": "Desktop client for Kirka.io",
     "logo": "logo.png",
     "accent": "#ff6b2c",
     "background": "#1d1f24",
@@ -15,14 +15,14 @@
     "radiusPx": 16
   },
   "seo": {
-    "title": "Polaris Client – Download für Kirka.io",
-    "description": "Polaris Client herunterladen: Desktop-Client für Kirka.io für Windows, Linux und macOS mit Prüfsummen, Installationsanleitung und Live-Status.",
+    "title": "Polaris Client – Download for Kirka.io",
+    "description": "Download Polaris Client: a desktop client for Kirka.io on Windows, Linux and macOS, with checksums, install guide and live status.",
     "socialImage": "social.png",
     "canonicalUrl": "https://itzariez.github.io/polaris-client-public/"
   },
   "hero": {
-    "title": "Kirka.io als eigenständige Desktop-App",
-    "text": "Polaris Client startet Kirka.io in einem eigenen Fenster und ergänzt es um ein Menü mit Fadenkreuz, HUD, Inventar, Skin-Katalog, Aufnahme, Sound-Packs und Leistungs-Einstellungen. Alle Einstellungen bleiben auf deinem Computer.\n\nUpdates für Inhalte kommen signiert und werden vom Client geprüft, bevor sie angewendet werden."
+    "title": "Kirka.io as a standalone desktop app",
+    "text": "Polaris Client runs Kirka.io in its own window and adds a menu with crosshair, HUD, inventory, Skin Catalog, recording, sound packs and performance settings. All settings stay on your computer.\n\nContent updates are signed and checked by the client before they are applied."
   },
   "sections": {
     "news": true,
@@ -44,20 +44,20 @@
     {
       "id": "version-3-2",
       "date": "2026-12-26",
-      "title": "Version 3.2 in Vorbereitung",
-      "text": "Mit 3.2 kommen der Skin-Katalog im Inventar, ein überarbeitetes Update-Intervall und diese neue Download-Seite. Die Version erscheint hier, sobald die Installationsdateien veröffentlicht sind."
+      "title": "Version 3.2 is here",
+      "text": "Version 3.2 brings the Skin Catalog in the Inventory, a reworked update interval and this download page. Since 3.2.2, new features can arrive with live updates, without a new installer."
     }
   ],
   "notices": [
     {
       "id": "unsigned-windows",
       "level": "info",
-      "text": "Die Windows-Dateien sind nicht codesigniert. SmartScreen zeigt deshalb beim ersten Start eine Warnung: „Weitere Informationen“ und dann „Trotzdem ausführen“."
+      "text": "The Windows files are not code-signed, so SmartScreen shows a warning on first launch: choose \"More info\" and then \"Run anyway\"."
     },
     {
       "id": "unsigned-macos",
       "level": "info",
-      "text": "Die macOS-App ist nicht notarisiert. Die nötigen Schritte für den ersten Start stehen unter „Installation“."
+      "text": "The macOS app is not notarized. The steps for the first launch are under \"Installation\"."
     }
   ],
   "downloads": {
@@ -69,125 +69,133 @@
   "requirements": [
     {
       "platform": "windows",
-      "text": "Windows 10 oder 11, 64 Bit. Grafikkarte mit WebGL-2-Unterstützung."
+      "text": "Windows 10 or 11, 64-bit. Graphics card with WebGL 2 support."
     },
     {
       "platform": "linux",
-      "text": "Aktuelle 64-Bit-Distribution (geprüft unter Ubuntu 24.04). Für die AppImage wird libfuse2 benötigt."
+      "text": "Current 64-bit distribution (tested on Ubuntu 24.04). The AppImage needs libfuse2."
     },
     {
       "platform": "macos",
-      "text": "macOS 12 Monterey oder neuer, Apple Silicon (arm64) oder Intel (x64)."
+      "text": "macOS 12 Monterey or newer, Apple Silicon (arm64) or Intel (x64)."
     }
   ],
   "install": [
     {
       "platform": "windows",
       "steps": [
-        "„Installer (.exe)“ herunterladen und starten.",
-        "Bei der SmartScreen-Meldung „Weitere Informationen“ und „Trotzdem ausführen“ wählen.",
-        "Installationsordner wählen und die Installation abschließen.",
-        "Alternativ die portable .exe ohne Installation starten."
+        "Download and run \"Installer (.exe)\".",
+        "When SmartScreen appears, choose \"More info\" and \"Run anyway\".",
+        "Choose the install folder and finish the installation.",
+        "Alternatively, run the portable .exe without installing."
       ]
     },
     {
       "platform": "linux",
       "steps": [
-        "AppImage herunterladen.",
-        "Im Terminal ausführbar machen: chmod +x PolarisClient-*.AppImage",
-        "Starten: ./PolarisClient-*.AppImage",
+        "Download the AppImage.",
+        "Make it executable in a terminal: chmod +x PolarisClient-*.AppImage",
+        "Start it: ./PolarisClient-*.AppImage",
         "Debian/Ubuntu: sudo apt install ./PolarisClient-*-linux-amd64.deb"
       ]
     },
     {
       "platform": "macos",
       "steps": [
-        "Die passende .dmg wählen (Apple Silicon oder Intel) und öffnen.",
-        "„Polaris Client“ in den Ordner „Programme“ ziehen.",
-        "Einmalig im Terminal: xattr -cr \"/Applications/Polaris Client.app\"",
-        "Auf Apple Silicon zusätzlich: codesign --force --deep --sign - \"/Applications/Polaris Client.app\""
+        "Pick the matching .dmg (Apple Silicon or Intel) and open it.",
+        "Drag \"Polaris Client\" into the Applications folder.",
+        "Once, in a terminal: xattr -cr \"/Applications/Polaris Client.app\"",
+        "On Apple Silicon also: codesign --force --deep --sign - \"/Applications/Polaris Client.app\""
       ]
     }
   ],
   "changelog": [
     {
+      "version": "3.2.3",
+      "date": "2026-12-26",
+      "items": [
+        "Every client (Normal and Owner) is notified of each new version automatically",
+        "The website, changelog and release notes are now fully in English"
+      ]
+    },
+    {
       "version": "3.2.2",
       "date": "2026-12-26",
       "items": [
-        "Skin-Katalog: Item-Details sind wieder gut lesbar, auch bei kleinem Menü",
-        "Skin-Katalog: keine Namen oder Links fremder Websites mehr",
-        "Neue Features kommen ab jetzt direkt mit den Live-Updates, ohne neue Installation"
+        "Skin Catalog: item details are easy to read again, even in a small menu",
+        "Skin Catalog: no names or links of other websites anymore",
+        "New features now arrive directly with live updates, without a new installation"
       ]
     },
     {
       "version": "3.2.1",
       "date": "2026-12-26",
       "items": [
-        "Profiländerungen (Rollen, Abzeichen, Namens-Styles) kommen wieder bei allen Spielern an",
-        "Skin-Katalog: Bild zu jedem Item, dazu Ersteller, Anzahl im Besitz von Spielern, Limit, Erscheinungsdatum und Waffe",
-        "Suche findet jetzt auch Waffen und Ersteller"
+        "Profile changes (roles, badges, name styles) reach every player again",
+        "Skin Catalog: a picture for every item, plus creator, copies owned by players, limit, release date and weapon",
+        "Search now also finds weapons and creators"
       ]
     },
     {
       "version": "3.2.0",
       "date": "2026-12-26",
       "items": [
-        "Skin-Katalog im Inventar: Suche, Filter nach Seltenheit, Kategorie, Preis und Verfügbarkeit, Sortierung, Quelle und Stand je Eintrag",
-        "Preise werden als Schätzung der jeweiligen Quelle gekennzeichnet; fehlende Werte werden nie erfunden",
-        "Profil-Styles erscheinen nur noch am echten Spielernamen, nie an der Kirka-ID",
-        "Ausgeblendete Features laufen im Normal Client nicht mehr im Hintergrund",
-        "Update-Prüfung alle 30 Sekunden, bei Fehlern mit Wartezeit bis 5 Minuten",
-        "Neue Download- und Statusseite"
+        "Skin Catalog in the Inventory: search, filters for rarity, category, price and availability, sorting, source and date per entry",
+        "Prices are marked as estimates of their source; missing values are never made up",
+        "Profile styles only appear on the real player name, never on the Kirka ID",
+        "Hidden features no longer run in the background in the Normal Client",
+        "Update check every 30 seconds, backing off up to 5 minutes on errors",
+        "New download and status page"
       ]
     },
     {
       "version": "3.1.0",
       "date": "2026-12-22",
       "items": [
-        "56 Client-Themen",
+        "56 client themes",
         "FPS Booster",
-        "Live-Updates über GitHub",
-        "Strenge Prüfung aller Einstellungen und Nachrichten"
+        "Live updates through GitHub",
+        "Strict validation of all settings and messages"
       ]
     }
   ],
   "issues": [
     {
       "id": "webgl-names",
-      "title": "Namen über Spielfiguren nicht gestaltbar",
-      "text": "Namen, die im 3D-Spielbild über den Spielern stehen, zeichnet Kirka.io mit WebGL. Profil-Styles erscheinen deshalb nur in Lobby, Profil und Scoreboard.",
+      "title": "Names above players cannot be styled",
+      "text": "Kirka.io draws the names above players in the 3D view with WebGL, so profile styles only appear in the lobby, profile and scoreboard.",
       "state": "open"
     },
     {
       "id": "appimage-fuse",
-      "title": "AppImage startet nicht (FUSE-Fehler)",
-      "text": "Auf neueren Ubuntu-Versionen fehlt libfuse2. Abhilfe: sudo apt install libfuse2t64 oder die AppImage mit --appimage-extract-and-run starten.",
+      "title": "AppImage does not start (FUSE error)",
+      "text": "Newer Ubuntu versions lack libfuse2. Fix: sudo apt install libfuse2t64, or start the AppImage with --appimage-extract-and-run.",
       "state": "workaround"
     }
   ],
   "faq": [
     {
-      "q": "Ist Polaris Client ein offizielles Programm von Kirka.io?",
-      "a": "Nein. Polaris Client ist ein unabhängiges Projekt und nicht mit Kirka.io verbunden."
+      "q": "Is Polaris Client an official Kirka.io program?",
+      "a": "No. Polaris Client is an independent project and not affiliated with Kirka.io."
     },
     {
-      "q": "Woher kommen die Skin-Preise?",
-      "a": "Aus öffentlichen Community-Preislisten. Es sind Schätzungen, keine offiziellen Werte. Jede Angabe zeigt, wann sie abgerufen wurde."
+      "q": "Where do the skin prices come from?",
+      "a": "From public community price lists. They are estimates, not official values. Every value shows when it was fetched."
     },
     {
-      "q": "Werden meine Daten hochgeladen?",
-      "a": "Nein. Einstellungen, Spielzeit und Inventar-Zwischenspeicher bleiben auf deinem Computer. Der Client lädt nur signierte Inhalts-Updates und, wenn du den Skin-Katalog öffnest, die öffentliche Preisliste."
+      "q": "Is my data uploaded?",
+      "a": "No. Settings, playtime and the inventory cache stay on your computer. The client only downloads signed content updates and, when you open the Skin Catalog, the public price list."
     },
     {
-      "q": "Wie prüfe ich, ob die Datei echt ist?",
-      "a": "Vergleiche die SHA-256-Prüfsumme der heruntergeladenen Datei mit dem Wert auf dieser Seite. Die Befehle stehen im Download-Bereich."
+      "q": "How do I check that the file is genuine?",
+      "a": "Compare the SHA-256 checksum of the downloaded file with the value on this page. The commands are in the download section."
     },
     {
-      "q": "Wie öffne ich das Menü im Spiel?",
-      "a": "Mit der rechten Umschalttaste. Ein zweiter Druck oder Escape schließt es wieder."
+      "q": "How do I open the menu in game?",
+      "a": "With the right Shift key. Press it again or Escape to close it."
     }
   ],
   "support": [],
-  "privacy": "Diese Seite setzt keine Cookies und verwendet kein Tracking. Beim Laden fragt dein Browser die Release-Liste direkt bei GitHub (api.github.com) ab; dabei gelten die Datenschutzbestimmungen von GitHub, und GitHub protokolliert die IP-Adresse aus Sicherheitsgründen.\n\nDer Client speichert Einstellungen nur lokal und sendet keine Nutzungsdaten.",
-  "security": "Inhalts-Updates für den Client sind mit Ed25519 signiert; der Client wendet nur gültig signierte Daten an. Installationsdateien stammen ausschließlich aus GitHub Releases dieses Projekts.\n\nSicherheitsprobleme bitte nicht öffentlich posten, sondern dem Polaris-Team privat melden."
+  "privacy": "This page sets no cookies and uses no tracking. When loading, your browser requests the release list directly from GitHub (api.github.com); GitHub's privacy policy applies, and GitHub logs the IP address for security reasons.\n\nThe client stores settings only locally and sends no usage data.",
+  "security": "Content updates for the client are signed with Ed25519; the client only applies validly signed data. Installers come exclusively from this project's GitHub Releases.\n\nPlease do not post security problems publicly; report them privately to the Polaris team."
 }

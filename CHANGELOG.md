@@ -1,54 +1,64 @@
 # Changelog
 
-Alle Versionen von Polaris Client, neueste zuerst. Dieselben Einträge zeigt der Client auf der Seite
-„Changelog“. Installer zu jeder Version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
+Every version of Polaris Client, newest first. The client shows the same entries on its
+"Changelog" page. Installers for each version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
+
+## 3.2.3 – Automatic notice for every new version, English website (2026-12-26)
+
+**New**
+
+- The client checks for new versions by itself and shows "Update available" on the General and Changelog pages, with a download button
+
+**Improved**
+
+- The download website, changelog and release notes are now fully in English
 
 ## 3.2.2 – Readable Skin Catalog details, new features without a new installer (2026-12-26)
 
-**Neu**
+**New**
 
 - New features from the Polaris team can now arrive as signed code with the normal live updates, without installing a new version
 
-**Verbessert**
+**Improved**
 
 - Skin Catalog: the item detail panel uses the full width, with labels on the left and values on the right, and stacks below the list on small menus
 - Skin Catalog: larger text in the value section; values appear as "Price list" and "Item database" without links to other websites
 
-**Behoben**
+**Fixed**
 
 - Skin Catalog: details were squeezed into narrow columns, so text showed one letter per line
 
 ## 3.2.1 – Profile delivery fix, item details in the Skin Catalog (2026-12-26)
 
-**Neu**
+**New**
 
 - Skin Catalog: a picture for every item plus creator, copies owned by players, unit limit, release date, weapon and item kind (from Kirka's public item list)
 - Skin Catalog: search also finds weapons and creators; sort by copies owned or release date
 
-**Behoben**
+**Fixed**
 
 - Player profile changes (roles, badges, name styles) reach every client again: updates and downloads now come from the public repository ItzAriez/polaris-client-public instead of a private one that other players could not read
 
 ## 3.2.0 – Skin Catalog, download website, profile fixes (2026-12-26)
 
-**Neu**
+**New**
 
 - Skin Catalog in the Inventory: every Kirka skin with rarity, type, how to get it and a community value estimate; your own items are marked, works offline from the last download
 - General page: "Download & status page" opens the official website in a separate window without access to your game session
 
-**Verbessert**
+**Improved**
 
 - Changes published by the owner arrive within about 30 seconds; after errors the client waits longer between checks, up to 5 minutes
 - Customization page shows which profile data is installed and where it is visible
 
-**Behoben**
+**Fixed**
 
 - Your short player ID in the lobby (for example #ABC123) is no longer styled like a player name
 - Name styles only apply to real player names, never to IDs, buttons or labels
 
 ## 3.1.0 – Live updates, Client Themen, FPS Booster (2026-12-22)
 
-**Neu**
+**New**
 
 - Client Themen: 56 complete menu themes that change colours and structure (navigation placement, frame, shapes, cards, active marker, texture, header, density, footer)
 - FPS Booster: render resolution and performance graphics set between matches, game mode during matches, dedicated GPU, smoother memory cleanup, no background throttling, higher process priority
@@ -56,7 +66,7 @@ Alle Versionen von Polaris Client, neueste zuerst. Dieselben Einträge zeigt der
 - Search shows a clear empty state with "Clear search"
 - New features appear only after the client team releases them; until then they do not exist in the menu, search, presets or exports
 
-**Verbessert**
+**Improved**
 
 - Clients notice owner changes within about 15 seconds through GitHub, without a rate limit and without stale CDN copies
 - Client Editor can fine-tune the menu structure of the active theme
@@ -69,7 +79,7 @@ Alle Versionen von Polaris Client, neueste zuerst. Dieselben Einträge zeigt der
 - Recorder reports a full disk at once and stops cleanly
 - The page agent talks to the client only over a checked message protocol with a per-load key
 
-**Behoben**
+**Fixed**
 
 - Owner changes now really reach every client: published files are uploaded automatically and read at the exact commit
 - "Open download page" for client updates now opens the published download link
@@ -77,25 +87,25 @@ Alle Versionen von Polaris Client, neueste zuerst. Dieselben Einträge zeigt der
 
 ## 3.0.0 – Client 3.0 (2026-12-20)
 
-**Neu**
+**New**
 
 - Skin Studio in the Skindex layout: tool column, paint directly on the 3D model with a texel grid, color wheel, body part toggles, templates, versions and trash
 - Use saved skins in the game: replaces the lobby and match character texture locally
 - New menu design: opaque graphite pill dashboard with the page list on the left, rounded page panel, search pill and status pill
 - Crosshair JSON import/export
 
-**Verbessert**
+**Improved**
 
 - One menu design instead of six styles; old bundles with a retired style still load
 - Every page and switch is checked by the automated end-to-end run
 
-**Behoben**
+**Fixed**
 
 - Desktop and app-menu entry is renamed correctly to the published client name
 
 ## 2.0.0 – Client 2.0 (2026-12-13)
 
-**Neu**
+**New**
 
 - Live CSS editor with validation, formatting, import/export and saved presets
 - Local playtime statistics with daily, weekly and monthly totals plus recent sessions
@@ -105,14 +115,14 @@ Alle Versionen von Polaris Client, neueste zuerst. Dieselben Einträge zeigt der
 - polaris:// deep links for game and profile pages with strict validation
 - Optional network-level ad blocker, off by default
 
-**Verbessert**
+**Improved**
 
 - Resource swapping and ad blocking now share one request pipeline with Kirka domains exempt from blocking
 - Statistics and recorder state are kept in the Electron main process, not in the game page
 
 ## 1.0.0 – Initial release ()
 
-**Neu**
+**New**
 
 - Feature registry with isolated, toggleable features
 - Crosshair editor, HUD widgets, visuals and player customizations
