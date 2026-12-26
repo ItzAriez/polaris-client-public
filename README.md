@@ -1,9 +1,9 @@
-# Polaris Client – Download
+# Polaris Client – öffentliche Dateien
 
-Öffentliche Download-Seite, Installer und signierte Updates für Polaris Client, den Desktop-Client für Kirka.io.
+Dieses Repository enthält nur, was Spieler ohne Zugriff auf den privaten Quellcode brauchen:
 
-- Website: https://itzariez.github.io/polaris-client-public/
-- Downloads: siehe [Releases](https://github.com/ItzAriez/polaris-client-public/releases) (Prüfsummen in `SHA256SUMS.txt`)
-- `updates/`: vom Owner signierte Inhalte. Clients prüfen jede Signatur; ein veränderter Inhalt wird abgelehnt.
+- die Download-Website (GitHub Pages: https://itzariez.github.io/polaris-client-public/)
+- Installer und `SHA256SUMS.txt` unter [Releases](https://github.com/ItzAriez/polaris-client-public/releases)
+- `updates/`: signierte Updates (Profile, Rollen, Abzeichen, Themen, Texte), die der Owner Client hochlädt
 
-Dieses Repository enthält nur veröffentlichte Dateien, keinen Quellcode und keine privaten Schlüssel.
+Kein Quellcode, kein privater Schlüssel. Clients akzeptieren nur Dateien mit gültiger Signatur.

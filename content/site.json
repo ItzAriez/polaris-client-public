@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-26T14:00:00.000Z",
+  "branding": {
+    "name": "Polaris Client",
+    "tagline": "Desktop-Client für Kirka.io",
+    "logo": "logo.png",
+    "accent": "#ff6b2c",
+    "background": "#1d1f24",
+    "surface": "#262930",
+    "surfaceAlt": "#30343c",
+    "text": "#f3efe8",
+    "muted": "#9d9890",
+    "border": "#3b3f48",
+    "radiusPx": 16
+  },
+  "seo": {
+    "title": "Polaris Client – Download für Kirka.io",
+    "description": "Polaris Client herunterladen: Desktop-Client für Kirka.io für Windows, Linux und macOS mit Prüfsummen, Installationsanleitung und Live-Status.",
+    "socialImage": "social.png",
+    "canonicalUrl": "https://itzariez.github.io/polaris-client-public/"
+  },
+  "hero": {
+    "title": "Kirka.io als eigenständige Desktop-App",
+    "text": "Polaris Client startet Kirka.io in einem eigenen Fenster und ergänzt es um ein Menü mit Fadenkreuz, HUD, Inventar, Skin-Katalog, Aufnahme, Sound-Packs und Leistungs-Einstellungen. Alle Einstellungen bleiben auf deinem Computer.\n\nUpdates für Inhalte kommen signiert und werden vom Client geprüft, bevor sie angewendet werden."
+  },
+  "sections": {
+    "news": true,
+    "downloads": true,
+    "requirements": true,
+    "install": true,
+    "changelog": true,
+    "issues": true,
+    "faq": true,
+    "status": true,
+    "support": true,
+    "privacy": true
+  },
+  "status": {
+    "level": "none",
+    "message": ""
+  },
+  "news": [
+    {
+      "id": "version-3-2",
+      "date": "2026-12-26",
+      "title": "Version 3.2 in Vorbereitung",
+      "text": "Mit 3.2 kommen der Skin-Katalog im Inventar, ein überarbeitetes Update-Intervall und diese neue Download-Seite. Die Version erscheint hier, sobald die Installationsdateien veröffentlicht sind."
+    }
+  ],
+  "notices": [
+    {
+      "id": "unsigned-windows",
+      "level": "info",
+      "text": "Die Windows-Dateien sind nicht codesigniert. SmartScreen zeigt deshalb beim ersten Start eine Warnung: „Weitere Informationen“ und dann „Trotzdem ausführen“."
+    },
+    {
+      "id": "unsigned-macos",
+      "level": "info",
+      "text": "Die macOS-App ist nicht notarisiert. Die nötigen Schritte für den ersten Start stehen unter „Installation“."
+    }
+  ],
+  "downloads": {
+    "releasesRepo": "ItzAriez/polaris-client-public",
+    "hiddenVersions": [],
+    "notesOverride": {},
+    "bundleUrl": "updates/v1/bundle"
+  },
+  "requirements": [
+    {
+      "platform": "windows",
+      "text": "Windows 10 oder 11, 64 Bit. Grafikkarte mit WebGL-2-Unterstützung."
+    },
+    {
+      "platform": "linux",
+      "text": "Aktuelle 64-Bit-Distribution (geprüft unter Ubuntu 24.04). Für die AppImage wird libfuse2 benötigt."
+    },
+    {
+      "platform": "macos",
+      "text": "macOS 12 Monterey oder neuer, Apple Silicon (arm64) oder Intel (x64)."
+    }
+  ],
+  "install": [
+    {
+      "platform": "windows",
+      "steps": [
+        "„Installer (.exe)“ herunterladen und starten.",
+        "Bei der SmartScreen-Meldung „Weitere Informationen“ und „Trotzdem ausführen“ wählen.",
+        "Installationsordner wählen und die Installation abschließen.",
+        "Alternativ die portable .exe ohne Installation starten."
+      ]
+    },
+    {
+      "platform": "linux",
+      "steps": [
+        "AppImage herunterladen.",
+        "Im Terminal ausführbar machen: chmod +x PolarisClient-*.AppImage",
+        "Starten: ./PolarisClient-*.AppImage",
+        "Debian/Ubuntu: sudo apt install ./PolarisClient-*-linux-amd64.deb"
+      ]
+    },
+    {
+      "platform": "macos",
+      "steps": [
+        "Die passende .dmg wählen (Apple Silicon oder Intel) und öffnen.",
+        "„Polaris Client“ in den Ordner „Programme“ ziehen.",
+        "Einmalig im Terminal: xattr -cr \"/Applications/Polaris Client.app\"",
+        "Auf Apple Silicon zusätzlich: codesign --force --deep --sign - \"/Applications/Polaris Client.app\""
+      ]
+    }
+  ],
+  "changelog": [
+    {
+      "version": "3.2.1",
+      "date": "2026-12-26",
+      "items": [
+        "Profiländerungen (Rollen, Abzeichen, Namens-Styles) kommen wieder bei allen Spielern an",
+        "Skin-Katalog: Bild zu jedem Item, dazu Ersteller, Anzahl im Besitz von Spielern, Limit, Erscheinungsdatum und Waffe",
+        "Suche findet jetzt auch Waffen und Ersteller"
+      ]
+    },
+    {
+      "version": "3.2.0",
+      "date": "2026-12-26",
+      "items": [
+        "Skin-Katalog im Inventar: Suche, Filter nach Seltenheit, Kategorie, Preis und Verfügbarkeit, Sortierung, Quelle und Stand je Eintrag",
+        "Preise werden als Schätzung der jeweiligen Quelle gekennzeichnet; fehlende Werte werden nie erfunden",
+        "Profil-Styles erscheinen nur noch am echten Spielernamen, nie an der Kirka-ID",
+        "Ausgeblendete Features laufen im Normal Client nicht mehr im Hintergrund",
+        "Update-Prüfung alle 30 Sekunden, bei Fehlern mit Wartezeit bis 5 Minuten",
+        "Neue Download- und Statusseite"
+      ]
+    },
+    {
+      "version": "3.1.0",
+      "date": "2026-12-22",
+      "items": [
+        "56 Client-Themen",
+        "FPS Booster",
+        "Live-Updates über GitHub",
+        "Strenge Prüfung aller Einstellungen und Nachrichten"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "webgl-names",
+      "title": "Namen über Spielfiguren nicht gestaltbar",
+      "text": "Namen, die im 3D-Spielbild über den Spielern stehen, zeichnet Kirka.io mit WebGL. Profil-Styles erscheinen deshalb nur in Lobby, Profil und Scoreboard.",
+      "state": "open"
+    },
+    {
+      "id": "appimage-fuse",
+      "title": "AppImage startet nicht (FUSE-Fehler)",
+      "text": "Auf neueren Ubuntu-Versionen fehlt libfuse2. Abhilfe: sudo apt install libfuse2t64 oder die AppImage mit --appimage-extract-and-run starten.",
+      "state": "workaround"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ist Polaris Client ein offizielles Programm von Kirka.io?",
+      "a": "Nein. Polaris Client ist ein unabhängiges Projekt und nicht mit Kirka.io verbunden."
+    },
+    {
+      "q": "Woher kommen die Skin-Preise?",
+      "a": "Aus öffentlichen Community-Quellen wie Kirka Hub. Es sind Schätzungen, keine offiziellen Werte. Jede Angabe zeigt ihre Quelle und den Abrufzeitpunkt."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Einstellungen, Spielzeit und Inventar-Zwischenspeicher bleiben auf deinem Computer. Der Client lädt nur signierte Inhalts-Updates und, wenn du den Skin-Katalog öffnest, die öffentliche Preisliste."
+    },
+    {
+      "q": "Wie prüfe ich, ob die Datei echt ist?",
+      "a": "Vergleiche die SHA-256-Prüfsumme der heruntergeladenen Datei mit dem Wert auf dieser Seite. Die Befehle stehen im Download-Bereich."
+    },
+    {
+      "q": "Wie öffne ich das Menü im Spiel?",
+      "a": "Mit der rechten Umschalttaste. Ein zweiter Druck oder Escape schließt es wieder."
+    }
+  ],
+  "support": [],
+  "privacy": "Diese Seite setzt keine Cookies und verwendet kein Tracking. Beim Laden fragt dein Browser die Release-Liste direkt bei GitHub (api.github.com) ab; dabei gelten die Datenschutzbestimmungen von GitHub, und GitHub protokolliert die IP-Adresse aus Sicherheitsgründen.\n\nDer Client speichert Einstellungen nur lokal und sendet keine Nutzungsdaten.",
+  "security": "Inhalts-Updates für den Client sind mit Ed25519 signiert; der Client wendet nur gültig signierte Daten an. Installationsdateien stammen ausschließlich aus GitHub Releases dieses Projekts.\n\nSicherheitsprobleme bitte nicht öffentlich posten, sondern dem Polaris-Team privat melden."
+}
