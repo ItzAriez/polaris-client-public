@@ -3,6 +3,12 @@
 Every version of Polaris Client, newest first. The client shows the same entries on its
 "Changelog" page. Installers for each version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
 
+## 3.2.4 – Discord Rich Presence set up by the client team (2026-12-27)
+
+**Improved**
+
+- Discord Rich Presence now uses the application set up by the client team; there is no Application ID field to fill in anymore
+
 ## 3.2.3 – Automatic notice for every new version, English website (2026-12-26)
 
 **New**
