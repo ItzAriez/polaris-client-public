@@ -3,6 +3,18 @@
 Every version of Polaris Client, newest first. The client shows the same entries on its
 "Changelog" page. Installers of the newest version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
 
+## 3.2.6 – Background Chest Opener (2026-12-27)
+
+**New**
+
+- Chest Opener page: opens your chests and character cards in the background while you play, with Start/Stop, chest choice, counts, progress, received items and history
+
+**Improved**
+
+- The opener keeps running with the menu closed and during matches, and continues by itself after a page reload
+- It repeats the request Kirka's own inventory sends, one chest at a time with a delay, and slows down when Kirka asks it to
+- Item names, rarities and images come from Kirka's answer and the client's item database
+
 ## 3.2.5 – No website links (2026-12-27)
 
 **Improved**
