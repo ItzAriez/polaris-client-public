@@ -1,7 +1,14 @@
 # Changelog
 
 Every version of Polaris Client, newest first. The client shows the same entries on its
-"Changelog" page. Installers for each version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
+"Changelog" page. Installers of the newest version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
+
+## 3.2.5 – No website links (2026-12-27)
+
+**Improved**
+
+- The download website has been retired; the client no longer links to it
+- The release page only offers the newest version
 
 ## 3.2.4 – Discord Rich Presence set up by the client team (2026-12-27)
 
