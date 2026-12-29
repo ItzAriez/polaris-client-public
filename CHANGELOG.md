@@ -3,6 +3,27 @@
 Every version of Polaris Client, newest first. The client shows the same entries on its
 "Changelog" page. Installers of the newest version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
 
+## 3.2.7 – Skin Catalog, chest opener without setup, 10 themes (2026-12-29)
+
+**New**
+
+- Skin Catalog page instead of the inventory: click a skin to see it large, zoom in, and go through the list with the arrow keys
+- Ten new menu themes; each one has its own layout, frame, shapes and colours
+
+**Improved**
+
+- Chest Opener works right away: it finds Kirka's routes by itself, nothing has to be opened by hand first
+- Chest Opener has a Refresh button and shows every opened item as it comes in
+- FPS Booster: GPU raster threads and zero-copy upload, Chromium background services switched off, higher process priority for the whole client
+- If the client does not start cleanly twice in a row, the GPU part of the booster switches itself off
+- The side menu is grouped into Game, Extras and Client
+- Themes from older versions are mapped to the closest new one automatically
+
+**Fixed**
+
+- Chest Opener no longer mistakes an empty Kirka list for the inventory
+- Chest Opener never calls Kirka routes that change your loadout
+
 ## 3.2.6 – Background Chest Opener (2026-12-27)
 
 **New**
@@ -12,7 +33,7 @@ Every version of Polaris Client, newest first. The client shows the same entries
 **Improved**
 
 - The opener keeps running with the menu closed and during matches, and continues by itself after a page reload
-- It repeats the request Kirka's own inventory sends, one chest at a time with a delay, and slows down when Kirka asks it to
+- One chest at a time with a delay; it slows down when Kirka asks it to
 - Item names, rarities and images come from Kirka's answer and the client's item database
 
 ## 3.2.5 – No website links (2026-12-27)
