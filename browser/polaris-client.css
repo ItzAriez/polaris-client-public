@@ -1,0 +1,106 @@
+/*
+Polaris Client 3.2.9 - browser CSS
+Works on kirka.io with any CSS loader (Stylus, the custom CSS box of another client, ...).
+This file has no menu: a stylesheet cannot react to clicks or store anything.
+The full menu for the browser is the userscript PolarisClient-3.2.9-browser.user.js.
+*/
+
+:root {
+  --polaris-accent: #7c5cff;             /* Accent color for scrollbars, selection and focus */
+  --polaris-crosshair: 1;                /* Polaris crosshair in matches (1 = on, 0 = off) */
+  --polaris-crosshair-color: #00ff88;    /* Crosshair color */
+  --polaris-crosshair-size: 8px;         /* Crosshair arm length (2–30px) */
+  --polaris-crosshair-thickness: 2px;    /* Crosshair thickness (1–8px) */
+  --polaris-crosshair-gap: 4px;          /* Crosshair gap (0–20px) */
+  --polaris-crosshair-dot: 0px;          /* Center dot size, 0 = off (0–8px) */
+  --polaris-native-crosshair: 0;         /* Show the game's own crosshair (1 = on, 0 = off) */
+  --polaris-hud-opacity: 100;            /* HUD opacity (0–100%) */
+  --polaris-hud-scale: 100;              /* HUD scale (70–130%) */
+  --polaris-chat-opacity: 100;           /* Chat opacity, 0 = hidden (0–100%) */
+  --polaris-chat-x: 0px;                 /* Chat offset X (-600–600px) */
+  --polaris-chat-y: 0px;                 /* Chat offset Y (-600–300px) */
+  --polaris-killfeed-opacity: 100;       /* Kill feed opacity, 0 = hidden (0–100%) */
+  --polaris-killfeed-scale: 100;         /* Kill feed scale (50–200%) */
+  --polaris-killpopup-opacity: 100;      /* Kill popup opacity, 0 = hidden (0–100%) */
+  --polaris-killpopup-scale: 100;        /* Kill popup scale (50–200%) */
+  --polaris-hitmarker-opacity: 100;      /* Hitmarker opacity, 0 = hidden (0–100%) */
+  --polaris-ui-hue: 0deg;                /* Menu hue shift (-180–180) */
+  --polaris-ui-saturation: 100;          /* Menu saturation (0–200%) */
+  --polaris-ui-brightness: 100;          /* Menu brightness (60–140%) */
+  --polaris-ui-scale: 100;               /* Menu scale (70–130%) */
+  --polaris-lobby-tint: #10141c;         /* Menu background tint */
+  --polaris-lobby-tint-strength: 0;      /* Menu background tint strength (0–90%) */
+  --polaris-game-brightness: 100;        /* Game brightness (50–150%) */
+  --polaris-game-contrast: 100;          /* Game contrast (50–150%) */
+  --polaris-game-saturation: 100;        /* Game saturation (0–200%) */
+}
+
+/* ---------- Polaris look */
+html {
+  scrollbar-color: var(--polaris-accent) transparent;
+  accent-color: var(--polaris-accent);
+}
+::selection { background: var(--polaris-accent); color: #fff; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--polaris-accent); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+input:focus-visible, button:focus-visible { outline: 2px solid var(--polaris-accent); outline-offset: 1px; }
+
+/* ---------- Menu colors and scale */
+#app > .interface {
+  filter: hue-rotate(var(--polaris-ui-hue)) saturate(calc(var(--polaris-ui-saturation) / 100)) brightness(calc(var(--polaris-ui-brightness) / 100));
+  zoom: calc(var(--polaris-ui-scale) / 100);
+}
+
+/* ---------- Menu background tint (0 % = the game's own background) */
+#app > .interface > .background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--polaris-lobby-tint);
+  opacity: calc(var(--polaris-lobby-tint-strength) / 100);
+}
+
+/* ---------- HUD
+   filter: opacity() and the separate scale/translate properties stack on top of the
+   game's own opacity and transform animations instead of replacing them. */
+.desktop-game-interface {
+  filter: opacity(calc(var(--polaris-hud-opacity) / 100));
+  scale: calc(var(--polaris-hud-scale) / 100);
+}
+.desktop-game-interface > #bottom-left > .chat {
+  filter: opacity(calc(var(--polaris-chat-opacity) / 100));
+  translate: var(--polaris-chat-x) var(--polaris-chat-y);
+}
+.kill-bar-cont { filter: opacity(calc(var(--polaris-killfeed-opacity) / 100)); zoom: calc(var(--polaris-killfeed-scale) / 100); }
+.animate-cont { filter: opacity(calc(var(--polaris-killpopup-opacity) / 100)); scale: calc(var(--polaris-killpopup-scale) / 100); }
+.hitmark { filter: opacity(calc(var(--polaris-hitmarker-opacity) / 100)); }
+.crosshair-cont,
+.crosshair-static { filter: opacity(var(--polaris-native-crosshair)); }
+
+/* ---------- Display filters (3D view only) */
+canvas#game, #game canvas {
+  filter: brightness(calc(var(--polaris-game-brightness) / 100)) contrast(calc(var(--polaris-game-contrast) / 100)) saturate(calc(var(--polaris-game-saturation) / 100));
+}
+
+/* ---------- Crosshair: four arms and a dot drawn with gradients, only while a match runs */
+:is(html:has(.desktop-game-interface))::after {
+  content: "";
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 2147482000;
+  pointer-events: none;
+  width: calc(2 * (var(--polaris-crosshair-size) + var(--polaris-crosshair-gap)) + var(--polaris-crosshair-thickness));
+  height: calc(2 * (var(--polaris-crosshair-size) + var(--polaris-crosshair-gap)) + var(--polaris-crosshair-thickness));
+  transform: translate(-50%, -50%);
+  opacity: var(--polaris-crosshair);
+  background:
+    linear-gradient(var(--polaris-crosshair-color), var(--polaris-crosshair-color)) left center / var(--polaris-crosshair-size) var(--polaris-crosshair-thickness) no-repeat,
+    linear-gradient(var(--polaris-crosshair-color), var(--polaris-crosshair-color)) right center / var(--polaris-crosshair-size) var(--polaris-crosshair-thickness) no-repeat,
+    linear-gradient(var(--polaris-crosshair-color), var(--polaris-crosshair-color)) center top / var(--polaris-crosshair-thickness) var(--polaris-crosshair-size) no-repeat,
+    linear-gradient(var(--polaris-crosshair-color), var(--polaris-crosshair-color)) center bottom / var(--polaris-crosshair-thickness) var(--polaris-crosshair-size) no-repeat,
+    linear-gradient(var(--polaris-crosshair-color), var(--polaris-crosshair-color)) center / var(--polaris-crosshair-dot) var(--polaris-crosshair-dot) no-repeat;
+  filter: drop-shadow(0 0 1px rgba(0, 0, 0, .9));
+}

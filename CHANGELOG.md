@@ -3,6 +3,18 @@
 Every version of Polaris Client, newest first. The client shows the same entries on its
 "Changelog" page. Installers of the newest version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
 
+## 3.2.9 – Polaris in the browser (2026-12-29)
+
+**New**
+
+- Browser version: the Polaris menu now also runs on kirka.io in Chrome, Edge, Opera or Firefox, no download of the client needed (userscript for Tampermonkey or Violentmonkey)
+- Polaris CSS: crosshair, HUD, chat, kill feed and menu colours as a plain CSS file; with Stylus every option gets its own slider
+
+**Improved**
+
+- The browser version gets the same live updates as the client: themes, texts, news and feature switches show up without reinstalling
+- Both browser files update themselves when a new version comes out
+
 ## 3.2.8 – Open all chests at once, Bolt prices, fullscreen skin editor (2026-12-29)
 
 **New**
