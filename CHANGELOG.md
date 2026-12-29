@@ -3,6 +3,26 @@
 Every version of Polaris Client, newest first. The client shows the same entries on its
 "Changelog" page. Installers of the newest version: [Releases](https://github.com/ItzAriez/polaris-client-public/releases).
 
+## 3.2.8 – Open all chests at once, Bolt prices, fullscreen skin editor (2026-12-29)
+
+**New**
+
+- Chest Opener: "Open all chests" opens every chest in your inventory in one go, however many there are
+- Every drop shows up in game at the bottom left, like in Dawn; Mythical and Paranormal drops get confetti
+- After a run you get a summary of everything you got, sorted by rarity
+- Skin editor has a Fullscreen button: only the editor is shown, Esc goes back
+
+**Improved**
+
+- Skin Catalog uses the Bolt price list for prices and also shows the other price lists
+- Skin Catalog refreshes by itself, so new skins show up without an update
+- Skin Catalog shows where a skin comes from (chest or card) when Kirka says so
+- A new skin in the editor starts empty, like on Skindex
+
+**Fixed**
+
+- Chest Opener asks Kirka once more before it stops, so no chest is left behind
+
 ## 3.2.7 – Skin Catalog, chest opener without setup, 10 themes (2026-12-29)
 
 **New**
